@@ -1,0 +1,1 @@
+# Tajbir-earning-bot-file
